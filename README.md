@@ -11,7 +11,7 @@ Backend developer building **Go + PostgreSQL** services for **healthcare**. At *
 
 [![Skills](https://skillicons.dev/icons?i=go,postgres,docker,linux,git,java,cs,python)](https://skillicons.dev)
 
-**Day to day:** Go · PostgreSQL · SQL Server · REST & SOAP · Docker · Linux · Git
+**Day to day:** Go · PostgreSQL · SQL Server · REST & SOAP · Docker · Linux · Git  
 **Domain:** RIS · PACS · HIS · telehealth · LGPD
 
 ## Open source
